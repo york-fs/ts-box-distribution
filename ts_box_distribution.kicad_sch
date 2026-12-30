@@ -1144,77 +1144,61 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 63.5) (xy 83.82 63.5)
+			(xy 81.28 73.66) (xy 104.14 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5316d64e-432a-4222-a9f5-4cea6d5701fe")
+		(uuid "a74f269a-5e7c-427f-9361-921040ffdf47")
 	)
 	(wire
 		(pts
-			(xy 81.28 66.04) (xy 83.82 66.04)
+			(xy 81.28 76.2) (xy 104.14 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8b04fbcc-e5d7-4cfc-bcfe-f9afc75e1c70")
+		(uuid "d90c8236-3341-43e4-96ed-28eb920ea734")
 	)
 	(wire
 		(pts
-			(xy 83.82 63.5) (xy 83.82 66.04)
+			(xy 104.14 73.66) (xy 104.14 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6775245e-e29f-4b75-b660-46375a7e949a")
+		(uuid "4af14c61-7a43-49a9-869d-89902116dc47")
 	)
 	(wire
 		(pts
-			(xy 83.82 66.04) (xy 86.36 66.04)
+			(xy 104.14 76.2) (xy 109.22 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00c53841-198b-4b30-b8fc-2e125e09d976")
+		(uuid "f67de443-8add-4442-930d-0385a2c84157")
 	)
 	(junction
-		(at 83.82 66.04)
+		(at 104.14 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8afd8528-07fb-4c55-bf29-5aa91f2027c9")
-	)
-	(wire
-		(pts
-			(xy 83.82 60.96) (xy 83.82 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06107bb1-ed4c-4dcf-a68b-82755a924e7e")
-	)
-	(junction
-		(at 83.82 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "00914c71-1d76-4ae0-aecf-d262ae923ad7")
+		(uuid "c5b08d64-fe4a-4e6c-88e8-018df7c35387")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 66.04 90)
+		(at 109.22 76.2 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "db4d6199-aa63-4fe3-a353-67fa1fccf800")
+		(uuid "874f4d06-8e5a-4019-8f08-19169271ba04")
 		(property "Reference" "#PWR01"
-			(at 86.36 72.39 0)
+			(at 109.22 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1223,7 +1207,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.96 66.04 90)
+			(at 114.82 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1231,7 +1215,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 66.04 0)
+			(at 109.22 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1240,7 +1224,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 66.04 0)
+			(at 109.22 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1249,7 +1233,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 66.04 0)
+			(at 109.22 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1258,7 +1242,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0342a1b-253d-46fe-a95b-b4e4aef7ba17")
+			(uuid "8d62f829-a2c9-4027-ab5f-8aa42a7e38cd")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -1269,17 +1253,33 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 106.68 76.2) (xy 106.68 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45625a85-91fb-419b-a40e-3068f2a0be53")
+	)
+	(junction
+		(at 106.68 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "906ebef2-900a-4b1e-bbb6-5a4963f4f914")
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 83.82 60.96 0)
+		(at 106.68 73.66 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5ea92f2f-75ec-4f4c-a4c3-b2d2307656b3")
+		(uuid "aac78794-784b-4394-a2c2-fafc93a1187a")
 		(property "Reference" "#FLG01"
-			(at 83.82 58.5 0)
+			(at 104.14 58.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1288,7 +1288,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 83.82 55.88 0)
+			(at 104.14 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1297,7 +1297,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 63.5 0)
+			(at 104.14 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1306,7 +1306,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 83.82 63.5 0)
+			(at 104.14 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1315,7 +1315,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 83.82 63.5 0)
+			(at 104.14 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1324,7 +1324,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "91566f46-959c-424c-85a1-7c9a16de855d")
+			(uuid "a66c7222-db68-4978-aa01-efaf0b9a29ee")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -1337,13 +1337,53 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 63.5) (xy 101.6 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bd5e9cb-d788-4a25-8f96-9e2298222443")
+	)
+	(label "SDN_HVD_OUT"
+		(at 101.6 63.5 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0fbe8a29-747d-4e9c-95b2-5d198e7b98b7")
+	)
+	(wire
+		(pts
+			(xy 81.28 66.04) (xy 101.6 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6d59daa-8948-464b-b65c-6b61e769826f")
+	)
+	(label "SDN_HVD_IN"
+		(at 101.6 66.04 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "adab58c5-0e96-4363-ad24-7599b1c8c831")
+	)
+	(wire
+		(pts
 			(xy 81.28 68.58) (xy 101.6 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "309aa850-46a3-4f2f-b45a-ab4880769e7e")
+		(uuid "63a40b2f-e396-423a-afc3-3d7e785626f6")
 	)
 	(label "12V_ENERGY_METER"
 		(at 101.6 68.58 180)
@@ -1353,7 +1393,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a7fa89eb-ab14-4d77-b113-423a01684655")
+		(uuid "a93e976b-cda3-4bd5-b9be-ec13acd9396b")
 	)
 	(wire
 		(pts
@@ -1363,7 +1403,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dd1ea8ca-8341-4dc5-9207-05e689d08f28")
+		(uuid "cc0cae9e-f38a-4a5b-848e-a244c309dc80")
 	)
 	(label "DISCHG"
 		(at 101.6 71.12 180)
@@ -1373,47 +1413,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "825ebb22-bcfb-4aeb-8fce-27d6c977559e")
-	)
-	(wire
-		(pts
-			(xy 81.28 73.66) (xy 101.6 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "215e92f9-e0e4-4f4c-b69d-24bc7f555752")
-	)
-	(label "SDN_HVD_IN"
-		(at 101.6 73.66 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "400943e1-cf33-4b0d-aec2-d591dfcb26bc")
-	)
-	(wire
-		(pts
-			(xy 81.28 76.2) (xy 101.6 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ff79580-0fe7-42ca-a727-b68c6bf71fca")
-	)
-	(label "SDN_HVD_OUT"
-		(at 101.6 76.2 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "61b71d80-7cfb-452b-b500-03d82b27e9ec")
+		(uuid "21ef7882-2a21-4b57-8a3b-f51b16291200")
 	)
 	(wire
 		(pts
@@ -1423,7 +1423,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "204decc3-4777-4771-801f-669b702f306e")
+		(uuid "b612a979-df9e-45e2-874d-c0f87afb199f")
 	)
 	(label "12V_TS_BOX_DETECTOR"
 		(at 101.6 78.74 180)
@@ -1433,7 +1433,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "b27211b1-df71-4424-a683-176e8ff360b5")
+		(uuid "31fb29bd-f60e-4882-9e21-6d4db6fa60a4")
 	)
 	(wire
 		(pts
@@ -1443,7 +1443,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "774f26b3-992b-4568-b876-d7933b6edc6a")
+		(uuid "b616cabf-e43a-4dbd-8e81-9edef76ebcfe")
 	)
 	(label "ABOVE_HV_LIMIT"
 		(at 101.6 81.28 180)
@@ -1453,7 +1453,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "c7ef93e6-c281-4ff0-99f9-27c5e9b73663")
+		(uuid "140cf300-44e6-4d86-8119-d769a40af26e")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
@@ -1577,7 +1577,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b4288dc0-2b61-476d-ba48-10ab5ad9d3ee")
+		(uuid "ef016b68-5633-4fc3-a0f5-1d32e06b1d9b")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1587,7 +1587,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4ebc99db-12a7-4f8e-8e19-52678f674235")
+		(uuid "6bd6e58c-e223-4fa1-9467-ad4d5d230b4c")
 		(property "Reference" "#PWR02"
 			(at 144.78 57.15 0)
 			(effects
@@ -1633,7 +1633,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5efc7e03-54e6-4084-89f3-d7dcdbfbffe4")
+			(uuid "f95602b0-9907-4fe6-924f-45c855ad5a7a")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -1652,7 +1652,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0e70160c-f24c-4811-9c5a-2590e6161d31")
+		(uuid "200fdfea-a444-456c-b73b-20dd2555ccfb")
 	)
 	(label "12V_ENERGY_METER"
 		(at 127 53.34 0)
@@ -1662,7 +1662,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "46d3dbfc-2643-4a81-a94e-44631228ac9c")
+		(uuid "eb0bc059-b16f-4616-b9e8-9138666d912d")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
@@ -1786,7 +1786,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4a2466b8-90ea-4a4b-a2ef-c5c45d37a33a")
+		(uuid "7d8578c7-a232-452e-b59c-552eb52352b6")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1796,7 +1796,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "01be0571-7887-42aa-a190-cf0c9f5a5ae5")
+		(uuid "bc3b4a42-5dc3-4372-8d46-1d9c6cce6322")
 		(property "Reference" "#PWR03"
 			(at 144.78 69.85 0)
 			(effects
@@ -1842,7 +1842,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3669f409-681f-4447-a39c-e610b72fc6b2")
+			(uuid "d47bee5a-d935-43be-8137-e141fdfb5b7e")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -1861,7 +1861,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4cbefb2d-ae49-4bfb-9278-feed54f2c656")
+		(uuid "b1eb72f5-3d7b-4d5e-afc8-13a1f3940a51")
 	)
 	(label "DISCHG"
 		(at 127 66.04 0)
@@ -1871,7 +1871,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9bb6d154-c9c2-4f92-9b7a-1ac86905cffe")
+		(uuid "04958226-ebb0-4196-9b57-d6c058ffc55d")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
@@ -1995,7 +1995,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6411dc95-1c55-4604-ad57-95f3f6e5275b")
+		(uuid "f9415e7d-1a1b-42ea-aa13-a2abe6c99405")
 	)
 	(label "SDN_HVD_OUT"
 		(at 127 76.2 0)
@@ -2005,7 +2005,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5e8352ce-31bd-414d-9772-1c26df5b5488")
+		(uuid "36eb98d5-4ffe-4635-b1f5-4311a5703ae6")
 	)
 	(wire
 		(pts
@@ -2015,7 +2015,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "184f5256-dd6e-408e-a95f-87cc4a576280")
+		(uuid "30ff27ab-8883-4b8a-bc8e-f56f72a8b160")
 	)
 	(label "SDN_HVD_IN"
 		(at 127 78.74 0)
@@ -2025,7 +2025,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5edefa3f-26b0-4c46-ab1c-a7351ccd0c25")
+		(uuid "5ca255d0-fcb4-4ff7-a351-e811d233b0e7")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
@@ -2035,7 +2035,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9515b296-7a72-49b9-8069-a6698c363c65")
+		(uuid "50b63003-4cf9-442f-a192-7471e48eeb67")
 		(property "Reference" "J5"
 			(at 154.94 91.44 0)
 			(effects
@@ -2127,16 +2127,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "1501a8e7-95ea-4058-8688-51dc03d2af18")
+			(uuid "5d8a66da-4a87-4c1f-b55e-93567bc005e7")
 		)
 		(pin "2"
-			(uuid "0ee376ac-b5e0-488a-975d-513f56dcb397")
+			(uuid "1235227b-68d1-4b95-9c3e-2da1d1dcb090")
 		)
 		(pin "3"
-			(uuid "7d184dcd-7892-4eb0-9fe8-a37fc20ec0a7")
+			(uuid "f20dba4e-d860-43cd-98d5-351136be0dd0")
 		)
 		(pin "4"
-			(uuid "f4ce0aa2-47a5-4e65-bc22-a4f51f282034")
+			(uuid "b5aa0bcf-78d1-4517-bd9f-0b0481bfc66a")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -2155,7 +2155,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d8f4346a-f91b-4b0a-8ad9-6f7f1effc732")
+		(uuid "4e15c59a-38ea-4496-ac10-4ad0709637ab")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2165,7 +2165,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "11bdb578-2b42-42ea-bfa3-92e96fd18183")
+		(uuid "70271ea0-2329-4985-a6c9-a09e2b2eeda3")
 		(property "Reference" "#PWR04"
 			(at 144.78 95.25 0)
 			(effects
@@ -2211,7 +2211,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "279867e0-ff09-4569-8a06-7308b5fd18cd")
+			(uuid "628c5ec6-50a1-45d5-ae22-a57237f725e0")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -2230,7 +2230,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0ff89cd0-0de7-4fa5-b770-acfe67e545cd")
+		(uuid "4e761c87-8497-453f-8064-cea0234d360e")
 	)
 	(label "12V_TS_BOX_DETECTOR"
 		(at 127 91.44 0)
@@ -2240,7 +2240,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c1a5068d-86da-4a59-bd26-2848dba84375")
+		(uuid "a55c7758-2e86-4080-9c6c-5840771f76b5")
 	)
 	(wire
 		(pts
@@ -2250,7 +2250,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b110417a-bb96-4fea-9ddc-b8eec1977fb1")
+		(uuid "4e0d6d00-d732-4f45-b305-9fe775443fe8")
 	)
 	(label "ABOVE_HV_LIMIT"
 		(at 127 93.98 0)
@@ -2260,11 +2260,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3f625729-cbb7-4a0a-a32c-f821c07069ee")
+		(uuid "db41b625-e5fe-4534-aeec-5a5c3f7443c4")
 	)
 	(no_connect
 		(at 147.32 96.52)
-		(uuid "e4dcaf65-eba3-4cdc-90df-fa16c10b25f7")
+		(uuid "50d14fbd-6091-453f-a644-5630c99752dc")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
@@ -2274,7 +2274,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "ae1403bc-5671-482f-ad80-e85634fa4c7d")
+		(uuid "c0e62d30-3eea-40e4-bdcd-61291f4f1044")
 		(property "Reference" "H1"
 			(at 78.74 107.95 0)
 			(effects
@@ -2322,7 +2322,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f470d002-ade2-41c6-a46f-b1043fb40340")
+			(uuid "4886d807-7924-426d-8942-069bc161853f")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -2341,7 +2341,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f15da012-2b46-476c-b684-27d2a5b9e5de")
+		(uuid "deb5030b-ade4-4c9b-b0b5-390e67439992")
 		(property "Reference" "#PWR05"
 			(at 76.2 118.11 0)
 			(effects
@@ -2387,7 +2387,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1865d38c-19cc-41a7-b5c0-fae57e6d3e94")
+			(uuid "09191835-d460-44f7-8e2b-486a509acc4d")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -2406,7 +2406,7 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "566b68cf-bbff-4875-bee3-3eb6a8f0bee2")
+		(uuid "b8c7727c-793f-451d-a254-09ca03505963")
 		(property "Reference" "H2"
 			(at 93.98 107.95 0)
 			(effects
@@ -2454,7 +2454,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3963c363-ca42-45d5-af4d-70102336f7f7")
+			(uuid "a4829fe8-4247-47b5-89c1-3b8b6b45323f")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -2473,7 +2473,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "90ecd12e-8cea-4024-9eb1-44b9ca38f094")
+		(uuid "9edd20e5-d107-47cb-b787-94dbbd04e7d6")
 		(property "Reference" "#PWR06"
 			(at 91.44 118.11 0)
 			(effects
@@ -2519,7 +2519,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c25ede5-01b0-454c-881b-77d28480546b")
+			(uuid "db16befb-4997-4fd9-a2eb-6fa798ce416f")
 		)
 		(instances
 			(project "ts_box_distribution"
@@ -2539,7 +2539,7 @@
 			)
 			(justify left)
 		)
-		(uuid "243461cb-c917-4b0e-ba4e-3601e9b2d0fd")
+		(uuid "0dfbc32e-7c15-4f8f-a50a-f1c42717176b")
 	)
 	(text "To TS Box"
 		(exclude_from_sim no)
@@ -2550,7 +2550,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8ca3adb6-c70d-47b0-af71-ae185918f90b")
+		(uuid "b43f47e4-e794-4d62-b813-ff340257de33")
 	)
 	(text "Mounting Holes"
 		(exclude_from_sim no)
@@ -2561,7 +2561,7 @@
 			)
 			(justify left)
 		)
-		(uuid "51475a0a-d42d-450d-9312-827126b051ad")
+		(uuid "0b7dd062-d494-4042-b5db-b82e138977b7")
 	)
 	(text "Pin 7 is fed by the TSAL supply. Keep it separate from pin 3 (FSUK EV4.10.16).\nJ5 has the same pinout as TS_BOX_DETECTOR on the TSAL logic board."
 		(exclude_from_sim no)
@@ -2572,7 +2572,7 @@
 			)
 			(justify left)
 		)
-		(uuid "88d23561-6ca4-4248-b412-2bb1c45c5d81")
+		(uuid "0756dbd1-e02c-4b91-9754-dda21b02247e")
 	)
 	(sheet_instances
 		(path "/"
